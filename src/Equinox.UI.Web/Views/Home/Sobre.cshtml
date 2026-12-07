@@ -1,0 +1,38 @@
+@{
+    ViewData["Title"] = "Sobre";
+}
+
+<h1>Sobre o Equinox Project</h1>
+<p class="lead">
+    O Equinox Project é uma aplicação de referência open-source que demonstra como construir sistemas
+    corporativos em .NET com uma arquitetura limpa, organizada e fácil de manter.
+</p>
+
+<div class="row">
+    <div class="col-md-6">
+        <h2>Principais funcionalidades</h2>
+        <ul>
+            <li><strong>Cadastro de clientes:</strong> listar, visualizar detalhes, criar, editar e remover clientes.</li>
+            <li><strong>Histórico de alterações:</strong> cada cliente possui um histórico completo das mudanças, graças ao Event Sourcing.</li>
+            <li><strong>Autenticação e autorização:</strong> login e registro de usuários com ASP.NET Identity, com permissões por claims (ex.: escrita e remoção de clientes).</li>
+            <li><strong>Validação de dados:</strong> regras de negócio validadas com FluentValidation e mensagens de erro amigáveis.</li>
+            <li><strong>API REST:</strong> as mesmas funcionalidades expostas via ASP.NET WebAPI, documentadas com Swagger UI.</li>
+        </ul>
+    </div>
+    <div class="col-md-6">
+        <h2>Arquitetura</h2>
+        <ul>
+            <li>Separação de responsabilidades em camadas, seguindo SOLID e Clean Code</li>
+            <li>DDD — Domain-Driven Design com Domain Model Pattern</li>
+            <li>CQRS — separação entre comandos e consultas, com MediatR</li>
+            <li>Event Sourcing para auditoria e histórico</li>
+            <li>Injeção de dependência centralizada (camada IoC)</li>
+            <li>Persistência com Entity Framework Core</li>
+        </ul>
+    </div>
+</div>
+
+<p>
+    <a asp-controller="Customer" asp-action="Index" class="btn btn-primary">Ver clientes</a>
+    <a href="https://github.com/EduardoPires/EquinoxProject" target="_blank" class="btn btn-outline-secondary">Código no GitHub</a>
+</p>
